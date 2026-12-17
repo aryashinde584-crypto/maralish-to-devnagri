@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maralish AI | Text Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="index.html">Maralish <span>AI</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a class="active" href="analyzer.html">Text Analyzer</a>
+      <a href="about.html">About Project</a>
+    </nav>
+  </header>
+
+  <main class="analyzer-page">
+    <div class="page-heading">
+      <p class="eyebrow">LET'S ANALYSE</p>
+      <h1>Maralish Text Analyzer</h1>
+      <p>Enter a sentence in Romanized Marathi and view its conversion and sentiment.</p>
+    </div>
+
+    <section class="analyzer-box">
+      <label for="sentence">Enter your Maralish sentence</label>
+      <textarea id="sentence" placeholder="Example: Aaj movie khup chhan hoti"></textarea>
+      <div class="examples">
+        <span>Try an example:</span>
+        <button type="button" class="example" data-text="Aaj movie khup chhan hoti">Positive</button>
+        <button type="button" class="example" data-text="Mala ha experience khup vait vatla">Negative</button>
+        <button type="button" class="example" data-text="Mi college la jat aahe">Neutral</button>
+      </div>
+      <button class="button analyze-button" id="analyzeBtn">Analyse Text</button>
+      <p class="small-note">This classroom demo uses a small word-mapping and keyword set. It is not the trained ML model.</p>
+    </section>
+
+    <section class="results" id="results" hidden>
+      <h2>Analysis Result</h2>
+      <div class="result-grid">
+        <div class="result-card">
+          <p class="result-label">Original Maralish Text</p>
+          <p class="result-value" id="originalOutput"></p>
+        </div>
+        <div class="result-card">
+          <p class="result-label">Devanagari Conversion</p>
+          <p class="result-value devanagari" id="marathiOutput"></p>
+        </div>
+      </div>
+      <div class="sentiment-card">
+        <div>
+          <p class="result-label">Predicted Sentiment</p>
+          <h3 id="sentimentOutput">Positive</h3>
+          <p id="sentimentDescription">The sentence contains positive words.</p>
+        </div>
+        <div class="sentiment-emoji" id="sentimentEmoji">😊</div>
+      </div>
+    </section>
+  </main>
+  <footer>Maralish AI · FY MSc (CS) Project · 2026–2027</footer>
+  <script src="script.js"></script>
+</body>
+</html>
