@@ -1,5 +1,28 @@
 {
   "dependencies": {
     "@supabase/supabase-js": "^2.120.1"
+  },
+  "name": "maralish-to-devnagri",
+  "version": "1.0.0",
+  "description": "sentiment of sentence",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aryashinde584-crypto/maralish-to-devnagri.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/aryashinde584-crypto/maralish-to-devnagri/issues"
+  },
+  "homepage": "https://github.com/aryashinde584-crypto/maralish-to-devnagri#readme",
+  "devDependencies": {
+    "vite": "^8.4.4"
   }
 }
